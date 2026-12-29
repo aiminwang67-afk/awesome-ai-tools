@@ -121,6 +121,7 @@
 - [Sora](https://sora.com) - OpenAI 推出的 AI 视频生成模型，可根据文字描述生成逼真视频
 - [Runway](https://runwayml.com) - AI 视频编辑和生成平台，支持文生视频、图生视频等多种功能
 - [Pika](https://pika.art) - AI 视频生成工具，界面简洁易用，适合快速创作短视频
+- [LobbyClip](https://www.lobbyclip.com/) - Combines two photos of friends, couples or pets into hotel-lobby duo videos; free layout previews and paid MP4 generation.
 - [Kling AI](https://klingai.com) - 快手推出的 AI 视频生成工具，支持文生视频和图生视频
 - [HeyGen](https://heygen.com) - AI 数字人视频生成平台，可创建逼真的虚拟主播视频
 
